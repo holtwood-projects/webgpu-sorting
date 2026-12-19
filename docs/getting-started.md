@@ -13,17 +13,13 @@ WebGPU Sorting 快速入门指南。
 
 ## 安装
 
-包目前还没有发布到 npm registry。先从源码构建 tarball，再在应用中安装：
+包目前还没有发布到 npm registry，但 v1.0.3 的 npm tarball 已经附在 GitHub Release 里。直接在应用中安装：
 
 ```bash
-git clone https://github.com/holtwood-projects/webgpu-sorting.git
-cd webgpu-sorting
-npm install
-npm pack
-
-# 在你的应用目录中
-npm install /path/to/webgpu-sorting/webgpu-sorting-1.0.3.tgz
+npm install https://github.com/holtwood-projects/webgpu-sorting/releases/download/v1.0.3/webgpu-sorting-1.0.3.tgz
 ```
+
+如果要测试本地源码副本，可以在仓库中执行 `npm install && npm pack`，然后在应用中安装生成的 tarball。
 
 ## 基本用法
 
