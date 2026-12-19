@@ -5,8 +5,11 @@ WebGPU Sorting —— 使用 WebGPU 计算着色器处理 Uint32Array 排序的 
 
 ## [Unreleased]
 
+## [v1.0.3] - 2026-12-19
+
 ### 新增
 
+- 恢复 release 工作流中的 npm 发布 job：补全 package `exports` / `sideEffects` 元数据，`npm pack` 前自动构建库产物；发布仍要求在仓库 secrets 中配置有效的 `NPM_TOKEN`。
 - 实现 GPU 前缀和(Blelloch scan):新增 `src/shaders/scan.wgsl` 与独立模块 `src/sorting/scan/ScanModule.ts`。
 - 为基数排序引入缓冲区预分配,并补齐单元测试与浏览器 E2E 测试。
 - 新增 GPU 运行时抽象层 `GPURuntime` / `browserGPURuntime`,提升可测试性并扩展测试覆盖。

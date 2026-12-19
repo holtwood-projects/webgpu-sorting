@@ -13,9 +13,13 @@ WebGPU Sorting 快速入门指南。
 
 ## 安装
 
+从 npm 安装：
+
 ```bash
 npm install webgpu-sorting
 ```
+
+如果要测试本地源码副本，可以在仓库中执行 `npm install && npm pack`，然后在应用中安装生成的 `webgpu-sorting-1.0.3.tgz`。
 
 ## 基本用法
 
