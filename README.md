@@ -10,13 +10,16 @@ A TypeScript reference project and demo for sorting `Uint32Array` data with WebG
 
 ## Try it
 
-Install the library from npm:
+The package is not currently published to the npm registry. Build and pack it from source, then install the local tarball in your application:
 
 ```bash
-npm install webgpu-sorting
+git clone https://github.com/holtwood-projects/webgpu-sorting.git
+cd webgpu-sorting
+npm install
+npm pack
+# in your application:
+npm install /path/to/webgpu-sorting/webgpu-sorting-1.0.3.tgz
 ```
-
-To test a local checkout instead, run `npm pack` in the repository and install the generated `webgpu-sorting-1.0.3.tgz` tarball in your application.
 
 The core API looks like this:
 
@@ -101,13 +104,16 @@ index.html demo entry
 
 ## 试用
 
-从 npm 安装库：
+这个包目前没有发布到 npm registry。可以从源码构建并打包，再在应用里安装这个本地 tarball：
 
 ```bash
-npm install webgpu-sorting
+git clone https://github.com/holtwood-projects/webgpu-sorting.git
+cd webgpu-sorting
+npm install
+npm pack
+# 在你的应用目录中：
+npm install /path/to/webgpu-sorting/webgpu-sorting-1.0.3.tgz
 ```
-
-如果要测试本地源码副本，可以在仓库里运行 `npm pack`，再在应用中安装生成的 `webgpu-sorting-1.0.3.tgz`。
 
 核心 API 大致这样使用：
 
