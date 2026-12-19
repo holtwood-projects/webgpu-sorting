@@ -5,6 +5,10 @@ WebGPU Sorting —— 使用 WebGPU 计算着色器处理 Uint32Array 排序的 
 
 ## [Unreleased]
 
+### 修复
+
+- 安全：升级 Vitest 至 5.1.2；强制 VitePress 构建链使用已修复的 Vite 6，并将 `css-what` 固定到已修复版本，清除文档站与测试依赖链漏洞。
+
 ## [v1.0.3] - 2026-12-19
 
 ### 新增

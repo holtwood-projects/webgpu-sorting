@@ -71,7 +71,7 @@
     "@playwright/test": "^1.60.0",
     "@typescript-eslint/eslint-plugin": "^8.59.0",
     "@typescript-eslint/parser": "^8.59.0",
-    "@vitest/coverage-v8": "^5.0.0",
+    "@vitest/coverage-v8": "^5.1.2",
     "@webgpu/types": "^0.1.69",
     "eslint": "^10.2.1",
     "eslint-config-prettier": "^10.1.8",
@@ -86,7 +86,7 @@
     "typescript-eslint": "^8.59.0",
     "vite": "^8.0.10",
     "vitepress": "^1.6.4",
-    "vitest": "^5.0.0",
+    "vitest": "^5.1.2",
     "vue": "^3.5.34"
   },
   "exports": {
@@ -95,5 +95,11 @@
       "import": "./dist/index.js"
     }
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "overrides": {
+    "vitepress": {
+      "vite": "^6.4.6"
+    },
+    "css-what": "^8.1.0"
+  }
 }
